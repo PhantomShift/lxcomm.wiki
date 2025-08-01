@@ -1,6 +1,4 @@
-# Startup Guide
-
-## Example Setup - GOG through Heroic Games Launcher
+# Example Setup - GOG through Heroic Games Launcher
 
 I own XCOM2 on GOG, and as such, use the Heroic Games Launcher for running the game.
 Anyone who has tried running the game on Linux will know that the vanilla version is
