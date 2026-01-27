@@ -102,7 +102,7 @@ Send those aliens crying back to their Elders, Commander.
 # Native Linux (Steam) Setup
 
 If running the native Linux version of the game,
-loading mods can be enabled by enabling the "Native Linux Mode" on the main page of LXCOMM.
+loading mods can be enabled by enabling the "Linux Native Mode" on the main page of LXCOMM.
 For the most part, setup should be the same as what was detailed for Heroic Games Launcher, with the following exceptions:
 
 - **Game Directory** - This should specifically point to `[library/path]/steamapps/common/XCOM 2/share/data`,
