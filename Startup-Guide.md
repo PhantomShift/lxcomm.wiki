@@ -98,3 +98,23 @@ If so, you've successfully launched a modded session of XCOM2! 🎉
 At this point you should be ready to start doing more significant modifications.
 Go crazy and break LXCOMM, bug reports and feedback are greatly appreciated.
 Send those aliens crying back to their Elders, Commander.
+
+# Native Linux (Steam) Setup
+
+If running the native Linux version of the game,
+loading mods can be enabled by enabling the "Native Linux Mode" on the main page of LXCOMM.
+For the most part, setup should be the same as what was detailed for Heroic Games Launcher, with the following exceptions:
+
+- **Game Directory** - This should specifically point to `[library/path]/steamapps/common/XCOM 2/share/data`,
+i.e. `/home/[user]/.local/share/Steam/steamapps/common/XCOM 2/share/data`.
+You may notice that there is a `xcom2-warofthechosen` subdirectory within this folder,
+but as far as my own testing found, this doesn't seem to be used for loading mods.
+- **Local Directory** - This should point to the profile inside the Feral Interactive folder,
+i.e. `/home/[user]/local/share/feral-interactive/XCOM 2 WotC/VFS/Local/my games/XCOM2 War of the Chosen/XComGame`
+- **Launch Command** - Given that only Steam has a native Linux version, if launching from LXCOMM, you should use `steam`
+- **Launch Args** - The application ID for XCOM2 is `268500`, so your only arg should be `steam://rungameid/268500`
+
+Note that if you're downloading mods via Steam Workshop instead of LXCOMM,
+currently you must add the downloads directory by going to `Settings > Local Mod Directories > Add Directory`
+and selecting the relevant Steam workshop folder, i.e. `/home/[user]/.local/share/Steam/steamapps/workshop/content/268500`.
+Currently no workshop page information will be readable from LXCOMM, though I hope to change this in the future.
